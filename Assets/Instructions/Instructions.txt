@@ -1,0 +1,65 @@
+**************************************************************
+**************************************************************
+Bienvenue dans Dodge Party, un jeu compétitif et amusant où vous devez éviter les obstacles et survivre plus longtemps que votre adversaire !
+**************************************************************
+**************************************************************
+
+1.Démarrer une partie :
+
+Lancez le jeu et accédez au menu principal.
+
+Cliquez sur le bouton "Click Here to Play".
+
+Patientez pendant le compte à rebours 4, 3, 2, 1, GO! avant le début de la partie.
+
+*****************************************************************
+
+2.Objectif :
+
+Esquivez les obstacles qui tombent aléatoirement dans l’arène.
+
+Survivez plus longtemps que votre adversaire pour gagner.
+
+**************************************************************
+
+3.Contrôles :
+
+**Clavier : ZQSD / touches directionnelles : Déplacement du personnage.
+
+**Manette (Optionnelle) :
+
+Stick analogique gauche : Déplacement du personnage.
+
+Bouton A : Interaction (si applicable).
+
+**************************************************************
+
+Gameplay :
+
+Les obstacles tombent aléatoirement dans l’arène avec des zones d’avertissement rouges avant leur chute.
+
+Toutes les 20 secondes, la difficulté augmente avec plus d'obstacles.
+
+Si un joueur est touché par un obstacle, il disparaît et la partie continue jusqu'à ce que les deux joueurs soient éliminés.
+
+Un timer visible affiche le temps de survie.
+
+**************************************************************
+
+Fin de partie :
+
+Si tous les joueurs ont été touchés :
+Vous serez redirigé vers le menu de fin où vous pouvez cliquer sur "Recommencer" pour lancer une nouvelle partie. Un message s'affichera en bas concernant votre victoire ou votre defaite.
+
+**************************************************************
+
+Conseils :
+
+Soyez stratégique dans vos déplacements pour éviter les zones d’avertissement.
+
+Profitez des premières secondes de jeu pour analyser les patterns d’obstacles.
+
+Restez mobile pour réduire les risques de collision.
+
+Amusez-vous bien et que le meilleur gagne !
+
